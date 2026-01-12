@@ -219,9 +219,5 @@ fraud_detection_project/
 * Pytest – Unit testing
 * Logging – Monitoring
 
----
 
-## Author
 
-**Shreya Sinha**
-Date: **12/01/2026**
